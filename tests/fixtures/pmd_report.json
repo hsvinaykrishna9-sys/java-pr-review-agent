@@ -1,0 +1,48 @@
+{
+  "formatVersion": 0,
+  "pmdVersion": "7.30.0",
+  "timestamp": "2026-12-19T03:17:41.298Z",
+  "files": [
+    {
+      "filename": "ROOT/src/main/java/demo/Calc.java",
+      "violations": [
+        {
+          "beginline": 17,
+          "begincolumn": 11,
+          "endline": 18,
+          "endcolumn": 10,
+          "description": "Avoid empty catch blocks",
+          "rule": "EmptyCatchBlock",
+          "ruleset": "Error Prone",
+          "priority": 3,
+          "externalInfoUrl": "https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#emptycatchblock"
+        },
+        {
+          "beginline": 23,
+          "begincolumn": 16,
+          "endline": 23,
+          "endcolumn": 22,
+          "description": "Use equals() to compare object references.",
+          "rule": "CompareObjectsWithEquals",
+          "ruleset": "Error Prone",
+          "priority": 3,
+          "externalInfoUrl": "https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#compareobjectswithequals"
+        },
+        {
+          "beginline": 23,
+          "begincolumn": 16,
+          "endline": 23,
+          "endcolumn": 22,
+          "description": "Use equals() to compare strings instead of \u0027\u003d\u003d\u0027 or \u0027!\u003d\u0027",
+          "rule": "UseEqualsToCompareStrings",
+          "ruleset": "Error Prone",
+          "priority": 3,
+          "externalInfoUrl": "https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#useequalstocomparestrings"
+        }
+      ]
+    }
+  ],
+  "suppressedViolations": [],
+  "processingErrors": [],
+  "configurationErrors": []
+}

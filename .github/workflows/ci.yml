@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+env:
+  PMD_VERSION: 7.30.0
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install PMD
+        run: |
+          curl -fsSL -o pmd.zip "https://github.com/pmd/pmd/releases/download/pmd_releases%2F${PMD_VERSION}/pmd-dist-${PMD_VERSION}-bin.zip"
+          unzip -q pmd.zip -d "$HOME" && echo "$HOME/pmd-bin-${PMD_VERSION}/bin" >> "$GITHUB_PATH"
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: docker build -t java-pr-review-agent .

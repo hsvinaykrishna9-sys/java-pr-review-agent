@@ -1,0 +1,32 @@
+name: Java PR Review Agent
+description: Reviews changed Java files in a pull request with PMD and an LLM, and posts inline comments grouped by severity.
+author: hsvinaykrishna9-sys
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  github-token:
+    description: Token used to read the PR and post the review
+    default: ${{ github.token }}
+  gemini-api-key:
+    description: Gemini API key. Leave empty to run PMD only.
+    required: false
+    default: ""
+  model:
+    description: Gemini model
+    default: gemini-2.5-flash
+  max-comments:
+    description: Maximum inline comments per review
+    default: "25"
+  no-llm:
+    description: Set to "true" to skip the LLM review
+    default: "false"
+runs:
+  using: docker
+  image: Dockerfile
+  env:
+    GITHUB_TOKEN: ${{ inputs.github-token }}
+    GEMINI_API_KEY: ${{ inputs.gemini-api-key }}
+    LLM_MODEL: ${{ inputs.model }}
+    INPUT_MAX_COMMENTS: ${{ inputs.max-comments }}
+    INPUT_NO_LLM: ${{ inputs.no-llm }}

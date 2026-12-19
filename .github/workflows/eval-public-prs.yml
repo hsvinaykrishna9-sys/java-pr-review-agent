@@ -1,0 +1,48 @@
+name: Evaluate on public PRs
+# Dry run on real open-source PRs listed in eval/public_prs.txt. Nothing is posted to those repos.
+# Needs a repository secret named GEMINI_API_KEY for the LLM half; without it, runs PMD only.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Gemini model
+        default: gemini-2.5-flash
+env:
+  PMD_VERSION: 7.30.0
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install PMD
+        run: |
+          curl -fsSL -o pmd.zip "https://github.com/pmd/pmd/releases/download/pmd_releases%2F${PMD_VERSION}/pmd-dist-${PMD_VERSION}-bin.zip"
+          unzip -q pmd.zip -d "$HOME" && echo "$HOME/pmd-bin-${PMD_VERSION}/bin" >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_MODEL: ${{ inputs.model }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::warning::No GEMINI_API_KEY secret, running PMD only"
+            python -m eval.run_public_prs --no-llm
+            cat eval/results/public_prs_pmd_only.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            python -m eval.run_public_prs
+            cat eval/results/public_prs_pmd_llm.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-pr-results
+          path: eval/results/

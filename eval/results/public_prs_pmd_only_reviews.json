@@ -1,0 +1,324 @@
+{
+  "apache/commons-lang#1945": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 1 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-lang#1944": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 8 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:381` ClassWithOnlyPrivateConstructorsShouldBeFinal (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:386` LooseCoupling (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:397` LooseCoupling (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:401` LooseCoupling (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:632` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:651` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:1422` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java:1429` MethodNamingConventions (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 381,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: ClassWithOnlyPrivateConstructorsShouldBeFinal**\n\nThis class has only private constructors and may be final ([ClassWithOnlyPrivateConstructorsShouldBeFinal](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal))\n\n<sub>PMD `ClassWithOnlyPrivateConstructorsShouldBeFinal`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 386,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: LooseCoupling**\n\nAvoid using implementation types like 'ArrayList'; use the interface instead ([LooseCoupling](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#loosecoupling))\n\n<sub>PMD `LooseCoupling`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 397,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: LooseCoupling**\n\nAvoid using implementation types like 'ArrayList'; use the interface instead ([LooseCoupling](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#loosecoupling))\n\n<sub>PMD `LooseCoupling`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 401,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: LooseCoupling**\n\nAvoid using implementation types like 'ArrayList'; use the interface instead ([LooseCoupling](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#loosecoupling))\n\n<sub>PMD `LooseCoupling`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 632,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe static method name 'testIsAssignable_GenericArrayToArrayInterfaces' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 651,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe static method name 'testIsAssignable_RawTypeArguments' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 1422,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testIsAssignable_GenericArrayToArrayInterfaces' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java",
+        "line": 1429,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testIsAssignable_RawTypeArguments' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      }
+    ]
+  },
+  "apache/commons-lang#1941": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 4 medium \u00b7 3 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:48` UnusedPrivateField (PMD)\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:49` UnusedPrivateField (PMD)\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:54` UnusedPrivateField (PMD)\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:55` UnusedPrivateField (PMD)\n\n### \ud83d\udfe1 Low\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:48` FinalFieldCouldBeStatic (PMD)\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:49` FinalFieldCouldBeStatic (PMD)\n- `src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java:54` FinalFieldCouldBeStatic (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 48,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: UnusedPrivateField**\n\nAvoid unused private fields such as 'name'. ([UnusedPrivateField](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#unusedprivatefield))\n\n<sub>PMD `UnusedPrivateField`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 49,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: UnusedPrivateField**\n\nAvoid unused private fields such as 'count'. ([UnusedPrivateField](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#unusedprivatefield))\n\n<sub>PMD `UnusedPrivateField`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 54,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: UnusedPrivateField**\n\nAvoid unused private fields such as 'label'. ([UnusedPrivateField](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#unusedprivatefield))\n\n<sub>PMD `UnusedPrivateField`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 55,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: UnusedPrivateField**\n\nAvoid unused private fields such as 'items'. ([UnusedPrivateField](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#unusedprivatefield))\n\n<sub>PMD `UnusedPrivateField`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 48,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe1 **LOW: FinalFieldCouldBeStatic**\n\nThe final field name could be made static ([FinalFieldCouldBeStatic](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#finalfieldcouldbestatic))\n\n<sub>PMD `FinalFieldCouldBeStatic`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 49,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe1 **LOW: FinalFieldCouldBeStatic**\n\nThe final field count could be made static ([FinalFieldCouldBeStatic](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#finalfieldcouldbestatic))\n\n<sub>PMD `FinalFieldCouldBeStatic`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/builder/ToStringBuilderJdkEncapsulationTest.java",
+        "line": 54,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe1 **LOW: FinalFieldCouldBeStatic**\n\nThe final field label could be made static ([FinalFieldCouldBeStatic](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#finalfieldcouldbestatic))\n\n<sub>PMD `FinalFieldCouldBeStatic`</sub>"
+      }
+    ]
+  },
+  "apache/commons-lang#1917": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 5 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java:122` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java:779` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java:800` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java:805` MethodNamingConventions (PMD)\n- `src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java:826` MethodNamingConventions (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java",
+        "line": 122,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe static method name 'lastIndexOfAnyBut_withSurrogateChars' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java",
+        "line": 779,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testLastIndexOfAnyBut_StringCharArray' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java",
+        "line": 800,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testLastIndexOfAnyBut_StringCharArrayWithSurrogateChars' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java",
+        "line": 805,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testLastIndexOfAnyBut_StringString' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/lang3/StringUtilsEqualsIndexOfTest.java",
+        "line": 826,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testLastIndexOfAnyBut_StringStringWithSurrogateChars' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      }
+    ]
+  },
+  "apache/commons-lang#1897": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 1 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-io#957": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 3 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-io#943": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**1 high \u00b7 1 medium \u00b7 0 low** across 4 changed Java file(s).\n\n### \ud83d\udd34 High\n- `src/main/java/org/apache/commons/io/ByteOrderMark.java:129` AvoidUsingVolatile (PMD)\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/apache/commons/io/ByteOrderMarkTest.java:121` CloseResource (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/main/java/org/apache/commons/io/ByteOrderMark.java",
+        "line": 129,
+        "side": "RIGHT",
+        "body": "\ud83d\udd34 **HIGH: AvoidUsingVolatile**\n\nUse of modifier volatile is not recommended. ([AvoidUsingVolatile](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_multithreading.html#avoidusingvolatile))\n\n<sub>PMD `AvoidUsingVolatile`</sub>"
+      },
+      {
+        "path": "src/test/java/org/apache/commons/io/ByteOrderMarkTest.java",
+        "line": 121,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this ExecutorService object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      }
+    ]
+  },
+  "apache/commons-io#940": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 1 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-io#922": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-io#897": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 1 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/main/java/org/apache/commons/io/input/ByteBufferCleaner.java:116` PreserveStackTrace (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/main/java/org/apache/commons/io/input/ByteBufferCleaner.java",
+        "line": 116,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: PreserveStackTrace**\n\nThrown exception does not preserve the stack trace of exception 'e' on all code paths ([PreserveStackTrace](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#preservestacktrace))\n\n<sub>PMD `PreserveStackTrace`</sub>"
+      }
+    ]
+  },
+  "apache/commons-text#809": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 3 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-text#808": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-text#807": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "apache/commons-text#806": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/apache/commons/text/StringSubstitutorTest.java:294` MethodNamingConventions (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/apache/commons/text/StringSubstitutorTest.java",
+        "line": 294,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: MethodNamingConventions**\n\nThe JUnit Jupiter test method name 'testReplace_JiraText178_WeirdPatterns4' doesn't match '[a-z][a-zA-Z0-9]*' ([MethodNamingConventions](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#methodnamingconventions))\n\n<sub>PMD `MethodNamingConventions`</sub>"
+      }
+    ]
+  },
+  "apache/commons-text#804": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 1 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "google/gson#3226": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "google/gson#3224": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "google/gson#3223": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `gson/src/test/java/com/google/gson/functional/MapTest.java:889` LiteralsFirstInComparisons (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "gson/src/test/java/com/google/gson/functional/MapTest.java",
+        "line": 889,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: LiteralsFirstInComparisons**\n\nPosition literals first in String comparisons ([LiteralsFirstInComparisons](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#literalsfirstincomparisons))\n\n<sub>PMD `LiteralsFirstInComparisons`</sub>"
+      }
+    ]
+  },
+  "google/gson#3221": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "google/gson#3219": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 5 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java:217` ClassWithOnlyPrivateConstructorsShouldBeFinal (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "gson/src/test/java/com/google/gson/functional/CustomDeserializerTest.java",
+        "line": 217,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: ClassWithOnlyPrivateConstructorsShouldBeFinal**\n\nThis class has only private constructors and may be final ([ClassWithOnlyPrivateConstructorsShouldBeFinal](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal))\n\n<sub>PMD `ClassWithOnlyPrivateConstructorsShouldBeFinal`</sub>"
+      }
+    ]
+  },
+  "jhy/jsoup#2686": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 0 medium \u00b7 0 low** across 2 changed Java file(s).\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": []
+  },
+  "jhy/jsoup#2684": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/jsoup/helper/HttpConnectionTest.java:420` CloseResource (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/jsoup/helper/HttpConnectionTest.java",
+        "line": 420,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this Connection object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      }
+    ]
+  },
+  "jhy/jsoup#2683": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 5 medium \u00b7 1 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/test/java/org/jsoup/helper/DataUtilTest.java:466` CloseResource (PMD)\n- `src/test/java/org/jsoup/helper/DataUtilTest.java:490` CloseResource (PMD)\n- `src/test/java/org/jsoup/helper/DataUtilTest.java:516` CloseResource (PMD)\n- `src/test/java/org/jsoup/helper/DataUtilTest.java:526` ClassWithOnlyPrivateConstructorsShouldBeFinal (PMD)\n- `src/test/java/org/jsoup/helper/DataUtilTest.java:543` CloseResource (PMD)\n\n### \ud83d\udfe1 Low\n- `src/main/java/org/jsoup/helper/DataUtil.java:307` EmptyControlStatement (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/test/java/org/jsoup/helper/DataUtilTest.java",
+        "line": 466,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this FailingInput object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      },
+      {
+        "path": "src/test/java/org/jsoup/helper/DataUtilTest.java",
+        "line": 490,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this TrackingInput object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      },
+      {
+        "path": "src/test/java/org/jsoup/helper/DataUtilTest.java",
+        "line": 516,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this FailingCloseInput object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      },
+      {
+        "path": "src/test/java/org/jsoup/helper/DataUtilTest.java",
+        "line": 526,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: ClassWithOnlyPrivateConstructorsShouldBeFinal**\n\nThis class has only private constructors and may be final ([ClassWithOnlyPrivateConstructorsShouldBeFinal](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_design.html#classwithonlyprivateconstructorsshouldbefinal))\n\n<sub>PMD `ClassWithOnlyPrivateConstructorsShouldBeFinal`</sub>"
+      },
+      {
+        "path": "src/test/java/org/jsoup/helper/DataUtilTest.java",
+        "line": 543,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: CloseResource**\n\nEnsure that resources like this FailingReadAndCloseInput object are closed after use ([CloseResource](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_errorprone.html#closeresource))\n\n<sub>PMD `CloseResource`</sub>"
+      },
+      {
+        "path": "src/main/java/org/jsoup/helper/DataUtil.java",
+        "line": 307,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe1 **LOW: EmptyControlStatement**\n\nEmpty if statement ([EmptyControlStatement](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_codestyle.html#emptycontrolstatement))\n\n<sub>PMD `EmptyControlStatement`</sub>"
+      }
+    ]
+  },
+  "jhy/jsoup#2681": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**0 high \u00b7 1 medium \u00b7 0 low** across 2 changed Java file(s).\n\n### \ud83d\udfe0 Medium\n- `src/main/java/org/jsoup/parser/HtmlTreeBuilderState.java:1644` LiteralsFirstInComparisons (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/main/java/org/jsoup/parser/HtmlTreeBuilderState.java",
+        "line": 1644,
+        "side": "RIGHT",
+        "body": "\ud83d\udfe0 **MEDIUM: LiteralsFirstInComparisons**\n\nPosition literals first in String comparisons ([LiteralsFirstInComparisons](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_bestpractices.html#literalsfirstincomparisons))\n\n<sub>PMD `LiteralsFirstInComparisons`</sub>"
+      }
+    ]
+  },
+  "jhy/jsoup#2676": {
+    "body": "## \ud83e\udd16 Java PR review\n\n**1 high \u00b7 0 medium \u00b7 0 low** across 6 changed Java file(s).\n\n### \ud83d\udd34 High\n- `src/main/java/org/jsoup/parser/Parser.java:30` AvoidUsingVolatile (PMD)\n\n<sub>AI review was off for this run (PMD only).</sub>",
+    "comments": [
+      {
+        "path": "src/main/java/org/jsoup/parser/Parser.java",
+        "line": 30,
+        "side": "RIGHT",
+        "body": "\ud83d\udd34 **HIGH: AvoidUsingVolatile**\n\nUse of modifier volatile is not recommended. ([AvoidUsingVolatile](https://docs.pmd-code.org/pmd-doc-7.30.0/pmd_rules_java_multithreading.html#avoidusingvolatile))\n\n<sub>PMD `AvoidUsingVolatile`</sub>"
+      }
+    ]
+  }
+}

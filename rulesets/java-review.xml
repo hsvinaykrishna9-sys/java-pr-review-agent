@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<ruleset name="java-pr-review"
+         xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 https://pmd.sourceforge.io/ruleset_2_0_0.xsd">
+    <description>
+        PMD's curated quickstart rules, which catch real problems with little noise.
+        Only violations on lines changed in the pull request are reported.
+    </description>
+    <rule ref="rulesets/java/quickstart.xml">
+        <!-- Pure formatting preferences that a reviewer should not spend comments on. -->
+        <exclude name="UselessParentheses"/>
+        <exclude name="ControlStatementBraces"/>
+        <exclude name="UnnecessaryFullyQualifiedName"/>
+    </rule>
+</ruleset>
